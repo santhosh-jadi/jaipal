@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+  body {
+    background-color: #FFF8EE;
+    color: #3B1F11;
+  }
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#F37021] to-[#D9580E] px-5 py-2.5 text-sm font-bold text-white shadow-glow transition hover:from-[#ff7e2e] hover:to-[#e05e12] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[#452310]/20 bg-white px-5 py-2.5 text-sm font-semibold text-[#452310] transition hover:border-[#F37021] hover:bg-[#FFF3E1] disabled:opacity-50;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#E9B949] to-[#D49A24] px-5 py-2.5 text-sm font-bold text-[#31180B] shadow-card transition hover:brightness-105 active:scale-[0.98];
+  }
+  .card-bakery {
+    @apply rounded-2xl border border-[#E9B949]/25 bg-white shadow-card;
+  }
+  .input-bakery {
+    @apply w-full rounded-xl border border-[#452310]/15 bg-[#FFFDF9] px-3.5 py-2.5 text-sm text-[#31180B] placeholder-[#7C4321]/50 outline-none transition focus:border-[#F37021] focus:ring-2 focus:ring-[#F37021]/20;
+  }
+  .badge-pill {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
